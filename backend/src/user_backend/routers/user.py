@@ -51,7 +51,7 @@ async def get_users():
 async def create_user(data: CreateUser):
     user = User()
     user.name = data.name
-    user.age = data.age + 1
+    user.age = data.age
     user.male = data.male
 
     with Database() as db:
